@@ -25,52 +25,57 @@ export function languageUrl(locale, href = location.href) {
 }
 
 export function addLanguageSwitch(container) {
-  const group = document.createElement('span');
-  group.className = 'language-switch';
-  group.dataset.language = language;
-  group.setAttribute('role', 'group');
-  group.setAttribute('aria-label', language === 'en' ? 'Site language' : 'Язык сайта');
+  const nextLanguage = language === 'en' ? 'ru' : 'en';
+  const link = document.createElement('a');
+  link.className = 'language-switch';
+  link.dataset.language = language;
+  link.href = languageUrl(nextLanguage);
+  link.hreflang = nextLanguage;
+  link.setAttribute('aria-label', language === 'en' ? 'Switch to Russian' : 'Переключить на английский');
+
+  for (const [locale, label] of [['ru', 'RU'], ['en', 'ENG']]) {
+    const position = document.createElement('span');
+    position.className = 'language-position';
+    position.textContent = label;
+    position.setAttribute('aria-hidden', 'true');
+    if (locale === language) position.classList.add('is-current');
+    link.append(position);
+  }
 
   const pebble = document.createElement('span');
   pebble.className = 'language-pebble';
   pebble.setAttribute('aria-hidden', 'true');
-  group.append(pebble);
+  link.append(pebble);
 
-  for (const [locale, label, name] of [['ru', 'RU', 'Русский'], ['en', 'ENG', 'English']]) {
-    const link = document.createElement('a');
-    link.href = languageUrl(locale);
-    link.lang = locale;
-    link.hreflang = locale;
-    link.textContent = label;
-    link.addEventListener('click', event => {
-      const destination = languageUrl(locale);
-      link.href = destination;
-      if (locale === language || event.button !== 0 || event.metaKey || event.ctrlKey ||
-          event.shiftKey || event.altKey || matchMedia('(prefers-reduced-motion: reduce)').matches ||
-          typeof pebble.animate !== 'function') return;
+  let moving = false;
+  link.addEventListener('click', event => {
+    const destination = languageUrl(nextLanguage);
+    link.href = destination;
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey ||
+        matchMedia('(prefers-reduced-motion: reduce)').matches ||
+        typeof pebble.animate !== 'function') return;
 
-      event.preventDefault();
-      const step = group.getBoundingClientRect().width / 2;
-      const from = language === 'en' ? step : 0;
-      const to = locale === 'en' ? step : 0;
-      if (pebble.getAnimations().length) return;
+    event.preventDefault();
+    if (moving) return;
+    moving = true;
 
-      const animation = pebble.animate([
-        { transform: `translateX(${from}px)` },
-        { transform: `translate(${step / 2}px, -7px) rotate(${to > from ? 17 : -17}deg)` },
-        { transform: `translateX(${to}px)` },
-      ], { duration: 240, easing: 'ease-in-out', fill: 'forwards' });
+    const step = link.getBoundingClientRect().width / 2;
+    const from = language === 'en' ? step : 0;
+    const to = nextLanguage === 'en' ? step : 0;
+    const duration = 240;
+    const animation = pebble.animate([
+      { transform: `translateX(${from}px)` },
+      { transform: `translate(${step / 2}px, -7px) rotate(${to > from ? 17 : -17}deg)` },
+      { transform: `translateX(${to}px)` },
+    ], { duration, easing: 'ease-in-out', fill: 'forwards' });
 
-      animation.finished.then(() => {
-        location.assign(destination);
-      }, () => {});
-      addEventListener('pageshow', () => animation.cancel(), { once: true });
-    });
-    link.setAttribute('aria-label', name);
-    if (locale === language) link.setAttribute('aria-current', 'true');
-    group.append(link);
-  }
+    setTimeout(() => location.assign(destination), duration);
+    addEventListener('pageshow', () => {
+      animation.cancel();
+      moving = false;
+    }, { once: true });
+  });
 
-  container.append(group);
-  return () => group.remove();
+  container.append(link);
+  return () => link.remove();
 }

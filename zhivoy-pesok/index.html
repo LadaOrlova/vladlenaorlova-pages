@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Живой песок</title>
+<title>Генератор музыки</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,opsz,wght@0,8..30,300..600;1,8..30,300..600&display=swap">
@@ -170,7 +170,7 @@
     .lead { display: none; }
   }
 </style>
-  <link rel="stylesheet" href="/language.css?v=pebble">
+  <link rel="stylesheet" href="/language.css?v=pebble-toggle">
 </head>
 <body>
 <div class="sand-language"></div>
@@ -186,7 +186,7 @@
 <section class="panel">
   <button class="hints-toggle" id="hints-toggle" type="button" aria-expanded="true" aria-controls="hints">Свернуть</button>
   <div id="hints">
-    <h1>Живой песок</h1>
+    <h1>Генератор музыки</h1>
     <p class="lead" id="lead">Нажми на песок для звука, проведи по нему, чтобы услышать шорох.</p>
     <ul>
       <li data-action="rock" id="stone-controls" style="--pigment: var(--indigo)">Камни меняют гармонию.</li>
@@ -201,14 +201,14 @@
 <button class="transport" id="sound" type="button">Включить звук</button>
 
 <script type="module">
-  import { localizePage } from '/static-language.js?v=pebble';
+  import { localizePage } from '/static-language.js?v=pebble-toggle';
   import copy from './english.js';
 
   localizePage(copy, document.querySelector('.sand-language'));
 </script>
 
 <script type="module">
-import { language } from '/language.js?v=pebble';
+import { language } from '/language.js?v=pebble-toggle';
 import { createSoundscape, leafPulse, stoneHarmony } from './soundscape.js?v=dunes';
 
 (() => {

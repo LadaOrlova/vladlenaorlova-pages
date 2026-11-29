@@ -7,6 +7,7 @@
   vertical-align: middle;
   isolation: isolate;
   color: inherit;
+  text-decoration: none;
   font: 600 .6875rem/1 system-ui, sans-serif;
 }
 
@@ -23,7 +24,7 @@
   pointer-events: none;
 }
 
-.language-switch a {
+.language-position {
   position: relative;
   display: grid;
   place-items: start center;
@@ -34,14 +35,19 @@
   text-decoration: none;
 }
 
-.language-switch a:hover {
+.language-switch:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.language-switch:hover .language-position:not(.is-current) {
   text-decoration: underline;
   text-underline-offset: .2em;
 }
 
-.language-switch a[aria-current="true"] { color: var(--language-ink, #793c34); }
+.language-position.is-current { color: var(--language-ink, #793c34); }
 
-.language-switch a:focus-visible {
+.language-switch:focus-visible {
   outline: 2px solid var(--language-ink, #793c34);
   outline-offset: 1px;
 }

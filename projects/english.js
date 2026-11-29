@@ -9,6 +9,6 @@ export default {
   "Бесплатный курс, который я собрала, чтобы научиться делать медленную, тёплую электронику.": "A free course I put together to learn how to make slow, warm electronic music.",
   "Лиминальные пространства": "Liminal Spaces (in Russian)",
   "О жизненных переходах и о том, как мы проживаем время между старым и новым.": "On life transitions and what it’s like to be between chapters.",
-  "Живой песок": "Living Sand",
+  "Генератор музыки": "Music Generator",
   "Музыкальный генератор, где движения по песку меняют узор и звук.": "An interactive instrument. Move across the sand to change its patterns and sound."
 };

@@ -1,5 +1,5 @@
 export default {
-  "Живой песок": "Living Sand",
+  "Генератор музыки": "Music Generator",
   "Песок на вибрирующей пластине. Узор меняется от движений курсора, нажатий, колеса мыши и клавиш.": "Sand on a vibrating plate. Move the pointer, click, scroll, or use the keyboard to change the pattern.",
   "Тёмный камень": "Dark stone",
   "Светлый камень": "Light stone",
