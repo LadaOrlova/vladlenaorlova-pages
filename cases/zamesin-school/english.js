@@ -7,7 +7,7 @@ export default {
   "Boost": "Boost",
   "Конкуренты": "Competition",
   "Покупатели": "Consumers",
-  "Один сайт для курсов, магазина и материалов": "One site for the courses, shop, and resources",
+  "От разрозненных площадок к единому сайту школы": "From separate platforms to one school website",
   "Я спроектировала единый сайт школы и собрала его с помощью ИИ. На сайте можно сравнить программы, почитать материалы школы до покупки и записаться на курс.": "I designed one website for the school and built it with AI. Visitors can compare courses, read the school’s resources before buying, and enrol.",
   "На главной можно сравнить программы по задачам: создать продукт, освоить ИИ или автоматизировать работу.": "The homepage lets readers compare courses by goal: build a product, learn to use AI, or automate work.",
   "Главная школы с карточками «Как делать продукт 2.0», Boost и Boost Pro": "School homepage showing How to Build a Product 2.0, Boost, and Boost Pro",
