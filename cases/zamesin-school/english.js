@@ -39,5 +39,11 @@ export default {
   "4C помогает сформулировать предложение бренда. Для этого сопоставляют сильные стороны компании и продукта, предложения конкурентов, культурный контекст и потребности покупателей.": "The 4C framework helps define what a brand offers its customers. It brings together the strengths of the company and its product, what competitors offer, the cultural context and what customers need.",
   "Как мы вместе с Mindbox спроектировали второй день конференции": "How we designed day two of the Mindbox conference",
   "Вместе с командой Mindbox мы спроектировали лабораторию вайбкодинга с Ваней Замесиным. Ей отвели весь второй день Mindbox Конференции — 24 октября. В первый день, 23 октября, в программе было больше 40 спикеров, в том числе представители Burger King, Guess и РБК. Для участия в лаборатории требовалась регистрация на оба дня.": "We worked with the Mindbox team to design a vibe coding lab with Vanya Zamesin. The lab ran for the entire second day of the Mindbox conference on October 24. The first day, October 23, featured more than 40 speakers, including representatives from Burger King, Guess and RBC. Participants had to register for both days to attend the lab.",
-  "В анонсах лаборатории мы рассказали о Школе Вани Замесина в профильных Telegram-каналах. Охват кампании составил около 200 000.": "We introduced the Vanya Zamesin School in posts promoting the lab across industry Telegram channels. The campaign had an estimated reach of 200,000."
+  "В анонсах лаборатории мы рассказали о Школе Вани Замесина в профильных Telegram-каналах.": "We introduced the Vanya Zamesin School in posts about the lab across industry Telegram channels.",
+  "Публикации в Telegram": "Telegram coverage",
+  "Около 159 тысяч просмотров у 13 анонсов в 10 каналах, где школу назвали по имени. Это сумма публичных счётчиков на 29 ноября 2026 года. Один читатель мог увидеть несколько постов.": "Thirteen announcements across ten channels mentioned the school by name and had about 159,000 views in total as of November 29, 2026. A reader could have seen more than one post.",
+  "В журнале публикаций также сохранились анонсы каналов «Дизраптор», «Корбут и коллеги», «Эмпатичный бизнес» и «Антон Власов». Их просмотры в сумму не входят.": "The publication log also records announcements from Disruptor, Korbut and Colleagues, Empatichny Biznes and Anton Vlasov. Their views are excluded from the total.",
+  "Дата": "Date",
+  "Канал и ссылка на пост": "Channel and post",
+  "Просмотры": "Views"
 };
