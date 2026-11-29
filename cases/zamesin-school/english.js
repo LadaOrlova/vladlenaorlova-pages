@@ -38,12 +38,10 @@ export default {
   "Я изучила продуктовые школы и курсы по вайбкодингу. Одной из заметных альтернатив платному курсу оказалось самостоятельное обучение с помощью YouTube, Telegram и ChatGPT.": "I studied product schools and vibe coding courses. One alternative to paying for a course stood out: learning independently with YouTube, Telegram and ChatGPT.",
   "4C помогает сформулировать предложение бренда. Для этого сопоставляют сильные стороны компании и продукта, предложения конкурентов, культурный контекст и потребности покупателей.": "The 4C framework helps define what a brand offers its customers. It brings together the strengths of the company and its product, what competitors offer, the cultural context and what customers need.",
   "Как мы представили школу в кампании с Mindbox": "How we introduced the school through our campaign with Mindbox",
-  "Вместе с командой Mindbox мы спроектировали лабораторию вайбкодинга с Ваней Замесиным. Ей отвели весь второй день Mindbox Конференции — 24 октября. В первый день, 23 октября, в программе было больше 40 спикеров, в том числе представители Burger King, Guess и РБК. Для участия в лаборатории требовалась регистрация на оба дня.": "We worked with the Mindbox team to design a vibe coding lab with Vanya Zamesin. The lab ran for the entire second day of the Mindbox conference on October 24. The first day, October 23, featured more than 40 speakers, including representatives from Burger King, Guess and RBC. Participants had to register for both days to attend the lab.",
-  "В анонсах лаборатории мы рассказали о Школе Вани Замесина в профильных Telegram-каналах.": "We introduced the Vanya Zamesin School in posts about the lab across industry Telegram channels.",
-  "Публикации в Telegram": "Telegram coverage",
-  "Около 159 тысяч просмотров у 13 анонсов в 10 каналах, где школу назвали по имени. Это сумма публичных счётчиков на 29 ноября 2026 года. Один читатель мог увидеть несколько постов.": "Thirteen announcements across ten channels mentioned the school by name and had about 159,000 views in total as of November 29, 2026. A reader could have seen more than one post.",
-  "В журнале публикаций также сохранились анонсы каналов «Дизраптор», «Корбут и коллеги», «Эмпатичный бизнес» и «Антон Власов». Их просмотры в сумму не входят.": "The publication log also records announcements from Disruptor, Korbut and Colleagues, Empatichny Biznes and Anton Vlasov. Their views are excluded from the total.",
-  "Дата": "Date",
-  "Канал и ссылка на пост": "Channel and post",
-  "Просмотры": "Views"
+  "Вместе с Mindbox мы спроектировали лабораторию вайбкодинга с Ваней Замесиным для второго дня конференции. В анонсах лаборатории профильные Telegram-каналы назвали Школу Вани Замесина.": "We worked with Mindbox to design a vibe coding lab with Vanya Zamesin for the second day of the conference. Industry Telegram channels named the Vanya Zamesin School in their announcements.",
+  "просмотров у анонсов, где упоминалась школа": "views on Telegram posts that mentioned the school",
+  "≈164 000": "≈164,000",
+  "Русский маркетинг — второй анонс": "Русский маркетинг — second announcement",
+  "New Retail — второй анонс": "New Retail — second announcement",
+  "Бескромный — второй анонс": "Бескромный — second announcement",
 };

@@ -60,10 +60,16 @@
     .brand-core::before {content:"";position:absolute;inset:-4% 50% -4% -4%;border-radius:999px 0 0 999px;background:linear-gradient(150deg,#fff6,#aeb4d533);z-index:-1}
     .brand-model p {margin:.5rem 0 0;font-size:.95rem}
     @media(max-width:36rem){.brand-field{aspect-ratio:1.06}.brand-field>span{max-width:8em}}
-    .campaign-posts {width:100%;border-collapse:collapse;font-size:.94rem;line-height:1.35;font-variant-numeric:tabular-nums}
-    .campaign-posts th,.campaign-posts td {padding:.6rem .4rem;text-align:left;border-bottom:1px solid #d7d7ce}
-    .campaign-posts th:last-child,.campaign-posts td:last-child {text-align:right;white-space:nowrap}
-    .campaign-posts th {font-size:.85rem}.campaign-posts a {text-underline-offset:.18em}
+    .campaign {margin:1.5rem 0 2rem;padding:clamp(1.2rem,4vw,2.4rem);background:#e7ece0;color:#263b30;border-radius:.9rem}
+    .campaign figcaption {display:grid;gap:.25rem}
+    .campaign-total {font:500 clamp(3.15rem,10vw,5.8rem)/1 Georgia,serif;letter-spacing:-.055em}
+    .campaign-caption {font-size:1rem;line-height:1.35}
+    .campaign-channels {display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem 1.1rem;border-top:1px solid #b0bdab;margin-top:1.35rem;padding-top:1.15rem}
+    .channel {font:500 clamp(1.04rem,2.35vw,1.38rem)/1.4 Georgia,serif;max-width:100%}
+    .channel a {text-decoration:underline;text-decoration-color:#adbba6;text-decoration-thickness:1px}
+    .channel a:hover,.channel a:focus-visible {text-decoration-color:currentColor;color:#193325}
+    .channel sup {font:600 .62em/1 system-ui,sans-serif;margin-left:.2em}
+    .channel sup a {padding:.22em}
   </style>
 </head>
 <body>
@@ -112,35 +118,32 @@
       </figure>
       <p>В анкете я отдельно спрашивала: «Где вы узнали о школе?» По ссылке команда видела, откуда человек перешёл на сайт, а из ответа узнавала, где он впервые услышал о школе.</p>
       <h2 id="mindbox">Как мы представили школу в кампании с Mindbox</h2>
-      <p>Вместе с командой Mindbox мы спроектировали лабораторию вайбкодинга с Ваней Замесиным. Ей отвели весь второй день Mindbox Конференции — 24 октября. В первый день, 23 октября, в программе было больше 40 спикеров, в том числе представители Burger King, Guess и РБК. Для участия в лаборатории требовалась регистрация на оба дня.</p>
-      <p>В анонсах лаборатории мы рассказали о Школе Вани Замесина в профильных Telegram-каналах.</p>
-      <h3 id="telegram-coverage">Публикации в Telegram</h3>
-      <p>Около 159 тысяч просмотров у 13 анонсов в 10 каналах, где школу назвали по имени. Это сумма публичных счётчиков на 29 ноября 2026 года. Один читатель мог увидеть несколько постов.</p>
-      <table class="campaign-posts" aria-labelledby="telegram-coverage">
-        <thead><tr><th scope="col">Дата</th><th scope="col">Канал и ссылка на пост</th><th scope="col">Просмотры</th></tr></thead>
-        <tbody>
-            <tr><td>10.09</td><td><a href="https://t.me/NewRetail/18163">New Retail</a></td><td>1 100</td></tr>
-            <tr><td>21.09</td><td><a href="https://t.me/smmrus/19020">Русский маркетинг</a></td><td>7 280</td></tr>
-            <tr><td>24.09</td><td><a href="https://t.me/dbeskromny/10084">Бескромный</a></td><td>40 300</td></tr>
-            <tr><td>24.09</td><td><a href="https://t.me/hutzp/3966">ХУЦПА</a></td><td>2 680</td></tr>
-            <tr><td>30.09</td><td><a href="https://t.me/honestmarketing/7245">Что вы мне рекламируете?</a></td><td>4 620</td></tr>
-            <tr><td>30.09</td><td><a href="https://t.me/sostav/42073">Sostav</a></td><td>3 730</td></tr>
-            <tr><td>01.10</td><td><a href="https://t.me/imceobeach/1970">I’m CEO, beach</a></td><td>38 800</td></tr>
-            <tr><td>14.10</td><td><a href="https://t.me/thedigitalclubchannel/8432">Digital Club Channel</a></td><td>481</td></tr>
-            <tr><td>16.10</td><td><a href="https://t.me/NewRetail/18378">New Retail</a></td><td>1 180</td></tr>
-            <tr><td>19.10</td><td><a href="https://t.me/setters/14519">SETTERS Media</a></td><td>5 070</td></tr>
-            <tr><td>19.10</td><td><a href="https://t.me/dbeskromny/10261">Бескромный</a></td><td>44 000</td></tr>
-            <tr><td>19.10</td><td><a href="https://t.me/smmrus/19235">Русский маркетинг</a></td><td>7 850</td></tr>
-            <tr><td>22.10</td><td><a href="https://t.me/shapizness/1125">Шапизнес</a></td><td>1 670</td></tr>
-        </tbody>
-      </table>
-      <p>В журнале публикаций также сохранились анонсы каналов «Дизраптор», «Корбут и коллеги», «Эмпатичный бизнес» и «Антон Власов». Их просмотры в сумму не входят.</p>
+      <p>Вместе с Mindbox мы спроектировали лабораторию вайбкодинга с Ваней Замесиным для второго дня конференции. В анонсах лаборатории профильные Telegram-каналы назвали Школу Вани Замесина.</p>
+      <figure class="campaign" aria-labelledby="telegram-coverage">
+        <figcaption id="telegram-coverage"><strong class="campaign-total">≈164 000</strong><span class="campaign-caption">просмотров у анонсов, где упоминалась школа</span></figcaption>
+        <div class="campaign-channels">
+          <span class="channel"><a href="https://t.me/setters/14519">SETTERS Media</a></span>
+          <span class="channel"><a href="https://t.me/smmrus/19020">Русский маркетинг</a><sup><a href="https://t.me/smmrus/19235" aria-label="Русский маркетинг — второй анонс" title="Русский маркетинг — второй анонс">2</a></sup></span>
+          <span class="channel">Дизраптор</span>
+          <span class="channel"><a href="https://t.me/sostav/42073">Sostav</a></span>
+          <span class="channel"><a href="https://t.me/hutzp/3966">ХУЦПА</a></span>
+          <span class="channel"><a href="https://telemetr.io/fa/channels/1375014632-empathybiz/posts">Эмпатичный бизнес</a></span>
+          <span class="channel"><a href="https://t.me/NewRetail/18163">New Retail</a><sup><a href="https://t.me/NewRetail/18378" aria-label="New Retail — второй анонс" title="New Retail — второй анонс">2</a></sup></span>
+          <span class="channel"><a href="https://t.me/dbeskromny/10084">Бескромный</a><sup><a href="https://t.me/dbeskromny/10261" aria-label="Бескромный — второй анонс" title="Бескромный — второй анонс">2</a></sup></span>
+          <span class="channel">Корбут и коллеги</span>
+          <span class="channel"><a href="https://t.me/thedigitalclubchannel/8432">Digital Club Channel</a></span>
+          <span class="channel"><a href="https://t.me/imceobeach/1970">I’m CEO, beach</a></span>
+          <span class="channel">Антон Власов</span>
+          <span class="channel"><a href="https://t.me/honestmarketing/7245">Что вы мне рекламируете?</a></span>
+          <span class="channel"><a href="https://t.me/shapizness/1125">Шапизнес</a></span>
+        </div>
+      </figure>
       <p><a href="https://zamesinschool.ru/">Сайт школы ↗</a></p>
     </article>
   </main>
   <script type="module">
     import { localizePage } from '/static-language.js?v=pebble-toggle';
-    import copy from './english.js?v=mindbox-campaign';
+    import copy from './english.js?v=mindbox-channels';
 
     localizePage(copy);
   </script>
