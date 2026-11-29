@@ -27,8 +27,6 @@ export default {
   "Сервис рассылок": "Email platform",
   "Визиты · UTM-метки · источник перехода": "Visits · UTM tags · referrer",
   "По ID визита я связала заказ из CRM с переходом на сайте. Так команда могла увидеть, по какой ссылке пришёл покупатель.": "I used the visit ID to match each linked CRM order to a website visit, so the team could see which link brought the buyer to the site.",
-  "Позиционирование бренда": "Brand positioning",
-  "Четыре ракурса для работы над позиционированием бренда.": "Four perspectives on brand positioning.",
   "Что я исследовала": "What I researched",
   "Когда я пришла, курс «Как делать продукт» шёл уже восемь лет. Boost был новым курсом.": "When I joined, How to Build a Product had been running for eight years. Boost was a new course.",
   "Ваня Замесин — предприниматель, продакт-менеджер, автор методологий Advanced Jobs To Be Done (AJTBD) и Next Move Theory (NMT).": "Vanya Zamesin is an entrepreneur, product manager and the creator of Advanced Jobs To Be Done (AJTBD) and Next Move Theory (NMT).",
@@ -37,5 +35,6 @@ export default {
   ", который прошли более 13 000 специалистов и предпринимателей, и интенсива по работе с ИИ и вайбкодингу": ", a course completed by more than 13,000 professionals and entrepreneurs, and an intensive course on AI and vibe coding called",
   "Я предложила собрать курсы, методологию и весь объём экспертного контента под одним брендом.": "I proposed bringing his courses, methodology and all his teaching materials together under one brand.",
   "Я инициировала исследование по методологии Advanced Jobs To Be Done (AJTBD), чтобы понять, какую задачу люди хотели решить с помощью обучения. Я сопоставила анкеты и отзывы выпускников, ответы до покупки и интервью команды. Смотрела, что человек уже пробовал, что ему мешало и как он понял бы, что обучение помогло.": "I initiated a study using Advanced Jobs to Be Done (AJTBD) to understand what people hoped a course would help them do. I compared alumni surveys and feedback with responses given before purchase and interviews conducted by the team. I looked at what people had already tried, what had got in their way, and how they would know the course had helped.",
-  "Я изучила продуктовые школы и курсы по вайбкодингу. Одной из заметных альтернатив платному курсу оказалось самостоятельное обучение с помощью YouTube, Telegram и ChatGPT.": "I studied product schools and vibe coding courses. One alternative to paying for a course stood out: learning independently with YouTube, Telegram and ChatGPT."
+  "Я изучила продуктовые школы и курсы по вайбкодингу. Одной из заметных альтернатив платному курсу оказалось самостоятельное обучение с помощью YouTube, Telegram и ChatGPT.": "I studied product schools and vibe coding courses. One alternative to paying for a course stood out: learning independently with YouTube, Telegram and ChatGPT.",
+  "4C помогает сформулировать предложение бренда. Для этого сопоставляют сильные стороны компании и продукта, предложения конкурентов, культурный контекст и потребности покупателей.": "The 4C framework helps define what a brand offers its customers. It brings together the strengths of the company and its product, what competitors offer, the cultural context and what customers need."
 };
