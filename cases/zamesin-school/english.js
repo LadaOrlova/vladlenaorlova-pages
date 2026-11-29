@@ -3,8 +3,6 @@ export default {
   "Основная навигация": "Main navigation",
   "← К кейсам": "← Back to case studies",
   "Как я запустила бренд «Школа Вани Замесина»": "How I launched the Vanya Zamesin School brand",
-  "Я инициировала исследование по методологии Advanced Jobs To Be Done (AJTBD). Цель исследования — понять, с какой задачей люди приходили на курсы, как уже пытались её решить, что им мешало и по каким признакам они оценивали результат. Материалом для исследования стали анкеты и отзывы выпускников, ответы до покупки и интервью команды.": "I initiated a study using Advanced Jobs to Be Done (AJTBD). The aim was to understand what people came to the courses to do, what they had already tried, what stood in their way, and how they would judge success. The study drew on alumni surveys and feedback, responses from prospective students, and interviews conducted by the team.",
-  "Сравнила продуктовые школы и курсы по вайбкодингу. Заметной альтернативой платному курсу было самообучение через YouTube, Telegram и ChatGPT.": "I compared product schools and vibe coding courses. A common alternative to paying for a course was to teach yourself through YouTube, Telegram, and ChatGPT.",
   "Как делать продукт": "How to Build a Product",
   "Boost": "Boost",
   "Конкуренты": "Competition",
@@ -37,5 +35,7 @@ export default {
   "У Вани сильный личный бренд. Он автор курса": "Vanya has a strong personal brand. He created",
   "«Как Делать Продукт»": "How to Build a Product",
   ", который прошли более 13 000 специалистов и предпринимателей, и интенсива по работе с ИИ и вайбкодингу": ", a course completed by more than 13,000 professionals and entrepreneurs, and an intensive course on AI and vibe coding called",
-  "Я предложила собрать курсы, методологию и весь объём экспертного контента под одним брендом.": "I proposed bringing his courses, methodology and all his teaching materials together under one brand."
+  "Я предложила собрать курсы, методологию и весь объём экспертного контента под одним брендом.": "I proposed bringing his courses, methodology and all his teaching materials together under one brand.",
+  "Я инициировала исследование по методологии Advanced Jobs To Be Done (AJTBD), чтобы понять, какую задачу люди хотели решить с помощью обучения. Я сопоставила анкеты и отзывы выпускников, ответы до покупки и интервью команды. Смотрела, что человек уже пробовал, что ему мешало и как он понял бы, что обучение помогло.": "I initiated a study using Advanced Jobs to Be Done (AJTBD) to understand what people hoped a course would help them do. I compared alumni surveys and feedback with responses given before purchase and interviews conducted by the team. I looked at what people had already tried, what had got in their way, and how they would know the course had helped.",
+  "Я изучила продуктовые школы и курсы по вайбкодингу. Одной из заметных альтернатив платному курсу оказалось самостоятельное обучение с помощью YouTube, Telegram и ChatGPT.": "I studied product schools and vibe coding courses. One alternative to paying for a course stood out: learning independently with YouTube, Telegram and ChatGPT."
 };
