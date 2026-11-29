@@ -37,7 +37,7 @@ li::marker {color:var(--accent)}
 h4 {margin:1rem 0 .15rem;font-size:1.06rem}
 article > .meta:first-child {margin:0 0 .35rem}
 section div {min-width:0;overflow-wrap:anywhere}
-nav {padding-top:1.25rem}
+nav {padding-top:1.25rem;--language-active:var(--accent)}
 @media print {nav {display:none}}
 
 #school-portfolio {margin-top:1.75rem}
@@ -49,6 +49,7 @@ nav {padding-top:1.25rem}
 .school-portfolio figcaption {margin-top:.25rem;color:var(--muted);font-size:.88rem}
 @media(max-width:32rem) {.school-portfolio {grid-template-columns:1fr}}
 </style>
+  <link rel="stylesheet" href="/language.css">
 </head>
 <body>
 <main>
@@ -163,5 +164,11 @@ nav {padding-top:1.25rem}
 <ul class="rows"><li>2025 Бренд, маркетинг и диджитал стратегия, 450 часов Ferma</li><li>2024 Как делать продукт, AJTBD Иван Замесин</li><li>2024 Краш-курса по донесению идей до людей текстами Наташа Бабаева</li><li>2024 Онбординг персональных AI-ассистентов Ксения Ярославцева, COO Welltory</li><li>2024 Soft skills для руководителя Eduson Academy</li><li>2023 Краш-курс по затаскиванию проектов в срок Наталья Бабаева</li><li>2023 Школа ченджеров Наташи Бабаевой Наташа Бабаева, Запуск новых продуктов, оптимизация процессов, выход на новые рынки, создание эффективных команд</li><li>2019 IE Business School IE Business School, Brand and Product Management</li><li>2018 Dina Shapiro, CEO of Yorkville Consulting in Learning, Transitioning from Waterfall to Agile Project Management</li><li>2018 in Learning Jeff Bloomfield, CEO Braintrust and Apex Training &amp; Development, Transitioning from Waterfall to Agile Project Management</li></ul>
 </div></section>
 </main>
+<script type="module">
+  import { localizePage } from '/static-language.js';
+  import copy from './english.js';
+
+  localizePage(copy);
+</script>
 </body>
 </html>

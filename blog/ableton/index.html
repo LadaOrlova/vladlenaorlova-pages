@@ -12,6 +12,7 @@
     figure { margin: 1.75rem 0; }
     figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
   </style>
+  <link rel="stylesheet" href="/language.css">
 </head>
 <body>
   <header>
@@ -29,5 +30,11 @@
       <p><a href="http://vladlenaorlova.ru/ableton/">Открыть курс ↗</a></p>
     </article>
   </main>
+<script type="module">
+  import { localizePage } from '/static-language.js';
+  import copy from './english.js';
+
+  localizePage(copy);
+</script>
 </body>
 </html>

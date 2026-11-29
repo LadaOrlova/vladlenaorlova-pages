@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Мои проекты</title>
   <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/language.css">
 </head>
 <body>
   <header><nav aria-label="Основная навигация">
@@ -21,5 +22,11 @@
   <li><a href="/zhivoy-pesok/">Живой песок</a><p>Музыкальный генератор, где движения по песку меняют узор и звук.</p></li>
 </ul>
   </main>
+<script type="module">
+  import { localizePage } from '/static-language.js';
+  import copy from './english.js';
+
+  localizePage(copy);
+</script>
 </body>
 </html>
