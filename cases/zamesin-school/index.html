@@ -24,152 +24,42 @@
     article h1 { font: 650 clamp(2rem, 6vw, 3.6rem)/1.12 system-ui, sans-serif; letter-spacing: -.045em; margin: 0 0 1.5rem; }
     article h2 { font: 650 clamp(1.3rem, 4vw, 1.65rem)/1.25 system-ui, sans-serif; margin: 2rem 0 .6rem; }
     article p { max-width: 65ch; }
-    .case-diagram {
-      --ink: #452633;
-      --accent: #a14a25;
-      margin: clamp(1.75rem, 5vw, 3rem) 0;
-      padding: clamp(1rem, 4vw, 2rem);
-      border-block: 1px solid #ccb6a2;
-      background: #fcf5e9;
-      color: var(--ink);
-      overflow-wrap: anywhere;
-    }
-    .case-diagram figcaption {
-      display: grid;
-      gap: .4rem;
-      margin-bottom: 1.25rem;
-      font: 400 clamp(1.65rem, 4.5vw, 2.65rem)/1.05 Georgia, serif;
-      letter-spacing: -.035em;
-    }
-    .case-diagram-input {
-      padding: .55rem 0;
-      border-top: 1px solid #dfc8b4;
-      font-size: .94rem;
-    }
-    .case-diagram-arrow {
-      width: 1px;
-      height: 1.2rem;
-      margin: .3rem auto .55rem;
-      background: var(--accent);
-      position: relative;
-    }
-    .case-diagram-arrow::after {
-      position: absolute;
-      bottom: 0;
-      left: -.22rem;
-      width: .42rem;
-      height: .42rem;
-      border: solid var(--accent);
-      border-width: 0 1px 1px 0;
-      transform: rotate(45deg);
-      content: "";
-    }
-    .case-note-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-    .case-note { padding: .85rem; }
-    .diagram-research .case-note-grid {
-      position: relative;
-      padding-bottom: .9rem;
-    }
-    .diagram-research .case-note-grid::after {
-      position: absolute;
-      bottom: 0;
-      inset-inline: 25%;
-      border-bottom: 1px solid var(--accent);
-      content: "";
-    }
-    .diagram-research .case-note {
-      position: relative;
-      border-top: 2px solid var(--accent);
-      background: transparent;
-    }
-    .diagram-research .case-note::after {
-      position: absolute;
-      top: 100%;
-      left: 50%;
-      height: .9rem;
-      border-left: 1px solid var(--accent);
-      content: "";
-    }
-    .diagram-research .case-diagram-arrow { margin-top: 0; }
-    .case-note-lilac { --accent: #75435d; }
-    .case-note span {
-      display: block;
-      margin-top: .25rem;
-      font-size: .9rem;
-      line-height: 1.45;
-    }
-    .diagram-brand {
-      background: #f6ecec;
-      border-color: #cfb5bd;
-    }
-    .diagram-brand .case-note-grid {
-      gap: 1px;
-      background: #d7bec1;
-      border-block: 1px solid #d7bec1;
-    }
-    .diagram-brand .case-note { background: #f6ecec; }
-    .diagram-brand .case-note strong { color: #713c55; }
-    .case-diagram-result {
-      padding: .85rem 1rem;
-      border-inline-start: .25rem solid #aa542f;
-      background: #f3ddbd;
-    }
-    .case-diagram-result p { margin: .25rem 0 0; }
-    .diagram-brand .case-diagram-result p { font: 400 clamp(1.12rem, 3vw, 1.55rem)/1.25 Georgia, serif; }
-    .diagram-analytics { background: #f6efe4; }
-    .case-note-steps {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.35rem;
-      counter-reset: step;
-    }
-    .case-note-steps .case-note {
-      position: relative;
-      padding: .55rem 0 0;
-      border-top: 1px solid #b27f65;
-      background: transparent;
-      counter-increment: step;
-    }
-    .case-note-steps .case-note::before {
-      display: block;
-      margin-bottom: .35rem;
-      color: var(--accent);
-      font: 400 1.2rem/1 Georgia, serif;
-      content: counter(step, decimal-leading-zero);
-    }
-    .case-note-steps .case-note + .case-note::after {
-      position: absolute;
-      top: .35rem;
-      left: -1.1rem;
-      color: var(--accent);
-      content: "→" / "";
-    }
-    .case-site { margin: 1.35rem 0 2rem; }
-    .case-site img { box-sizing: border-box; display: block; width: 100%; height: auto; border: 1px solid #ddd6cc; }
-    .case-site figcaption { margin-top: .55rem; color: #625654; font-size: .88rem; line-height: 1.45; }
-    @media (max-width: 34rem) {
-      .case-note-steps { grid-template-columns: 1fr; gap: .75rem; }
-      .case-note-steps .case-note { padding-inline-start: 2rem; }
-      .case-note-steps .case-note::before { position: absolute; left: 0; top: .6rem; }
-      .case-note-steps .case-note + .case-note::after { content: none; }
-    }
-    @media (max-width: 24rem) {
-      .case-note-grid { grid-template-columns: 1fr; }
-      .diagram-research .case-note-grid {
-        gap: .45rem;
-        padding: 0 0 0 .5rem;
-        border-left: 1px solid var(--accent);
-      }
-      .diagram-research .case-note-grid::after,
-      .diagram-research .case-note::after { content: none; }
-      .diagram-research .case-note { border-top: 0; padding-block: .45rem; }
-    }
+    .case-diagram { margin:2rem 0; padding:clamp(.9rem,3vw,2rem); background:#f8f5ec; color:#292b25; border-top:2px solid #514d40; }
+    .case-diagram figcaption {font:500 clamp(1.4rem,4vw,2.1rem)/1.12 Georgia,serif; margin-bottom:1.1rem}
+    .case-note-grid,.route {list-style:none;padding:0;margin:0}
+    .case-note-grid {display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .case-note {border-top:3px solid #41796c;padding:.65rem 0}
+    .case-note-lilac {border-color:#ac613e}
+    .case-note span {display:block;margin-top:.45rem;line-height:1.48}
+    .merge {display:block;width:100%;height:3rem;fill:none;stroke-width:3}
+    .case-diagram-result,.proposition {text-align:center;border-block:1px solid #aa9679;padding:.8rem}
+    .case-diagram-result p,.proposition p {margin:.3rem auto;font:500 1.25rem/1.35 Georgia,serif}
+    .sources-map {--blue:#284cc8;margin:2rem 0;padding:clamp(1rem,3vw,2rem);color:#182853;font-family:Arial,sans-serif;background-color:#e8edea;background-image:linear-gradient(#55758718 1px,transparent 1px),linear-gradient(90deg,#55758718 1px,transparent 1px);background-size:22px 22px}
+    .sources-map figcaption {color:#203ca3;font-size:clamp(1.55rem,4vw,2.65rem);line-height:1.05;letter-spacing:-.04em}
+    .tracks {display:grid;grid-template-columns:minmax(0,1.28fr) minmax(1.8rem,.42fr) minmax(0,1.15fr);align-items:center;margin:1rem 0}
+    .tracks ul {align-self:stretch;margin:0;padding:0;list-style:none;display:grid;grid-template-rows:repeat(5,1fr)}
+    .tracks li {min-height:3.4rem;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:.35rem;box-sizing:border-box;line-height:1.2}
+    .tracks li::after {content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--blue)}
+    .tracks li strong {font-weight:600}.tracks li span {font-size:.85rem}
+    .track-bend {align-self:stretch;position:relative}
+    .tracks svg {position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateY(calc(10% - 1px))}
+    .tracks path {fill:none;stroke:var(--blue);stroke-width:2;vector-effect:non-scaling-stroke}
+    .track-end {position:relative;isolation:isolate;margin-top:3.4rem;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;box-sizing:border-box;padding:12%;color:#1a2757;background:radial-gradient(ellipse at 34% 24%,#c1edf1,transparent 48%),radial-gradient(ellipse at 38% 72%,#cfa6d5,transparent 57%),radial-gradient(circle at 82% 70%,#ffae77,transparent 58%),#c8c4df;box-shadow:7px 8px 22px #ec86594d}
+    .track-end::before {content:"";position:absolute;z-index:-1;inset:-4% 50% -4% -4%;border-radius:999px 0 0 999px;background:linear-gradient(145deg,#fcfbff94,#c1c5e459 58%,#d79ca775);box-shadow:inset 1px 0 3px #fff9}
+    .track-end strong {font-size:clamp(.95rem,2vw,1.45rem);line-height:1.15}
+    .track-note {margin:1.3rem 0 0;max-width:56ch;line-height:1.45}
+    @media(max-width:34rem){.sources-map{width:calc(100% + 1rem);margin-left:-.5rem;box-sizing:border-box;padding:.8rem}.tracks{grid-template-columns:minmax(0,1.06fr) 1.3rem minmax(0,1fr)}.tracks li{min-height:3.9rem;font-size:.92rem}.tracks li span{font-size:.76rem}.track-end{margin-top:3.9rem;padding:8%}.track-end strong{font-size:.86rem}}
+    .case-site {margin:1.5rem 0}.case-site img {display:block;width:100%;height:auto}.case-site figcaption {font-size:.9rem}
+    @media(max-width:42rem){.evidence{grid-template-columns:1fr}.case-diagram{overflow-wrap:break-word}}
+    .brand-model {margin:1rem 0 2rem;padding:clamp(.8rem,3vw,2rem);color:#152c80;font-family:Arial,sans-serif;background-color:#e8edea;background-image:linear-gradient(#55758718 1px,transparent 1px),linear-gradient(90deg,#55758718 1px,transparent 1px);background-size:22px 22px}
+    .brand-model figcaption {font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.1;letter-spacing:-.04em}
+    .brand-field {position:relative;isolation:isolate;max-width:34rem;margin:.7rem auto;display:grid;grid-template-columns:repeat(2,1fr);aspect-ratio:1.45;align-items:center;text-align:center;font-size:clamp(.92rem,2.2vw,1.2rem);line-height:1.16}
+    .brand-field svg {position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+    .brand-field>span {max-width:11em;justify-self:center;padding:0 .3em}
+    .brand-core {position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:26%;aspect-ratio:1;border-radius:50%;display:grid;place-content:center;background:radial-gradient(at 20% 20%,#b9e3ef,transparent 65%),linear-gradient(135deg,#b6bddc,#d1a8d3 65%,#ffb170);box-shadow:4px 4px 15px #f8a67155;font-weight:600;font-size:clamp(.73rem,1.8vw,1.03rem);color:#202e55}
+    .brand-core::before {content:"";position:absolute;inset:-4% 50% -4% -4%;border-radius:999px 0 0 999px;background:linear-gradient(150deg,#fff6,#aeb4d533);z-index:-1}
+    .brand-model p {margin:.5rem 0 0;font-size:.95rem}
+    @media(max-width:36rem){.brand-field{aspect-ratio:1.06}.brand-field>span{max-width:8em}}
   </style>
 </head>
 <body>
@@ -193,23 +83,23 @@
           <li class="case-note"><strong>Как делать продукт</strong><span>Понять, что нужно рынку и что делать с продуктом дальше.</span></li>
           <li class="case-note case-note-lilac"><strong>Boost</strong><span>Взять свою задачу и собрать работающий прототип с ИИ.</span></li>
         </ul>
-        <div class="case-diagram-arrow" aria-hidden="true"></div>
+        <svg class="merge" viewBox="0 0 400 50" preserveAspectRatio="none" aria-hidden="true"><path d="M98 0 C98 32 200 12 200 50" stroke="#41796c"/><path d="M302 0 C302 32 200 12 200 50" stroke="#ac613e"/></svg>
         <div class="case-diagram-result"><strong>Что связало курсы</strong><p>Понять, что стоит делать, и научиться делать это самостоятельно.</p></div>
       </figure>
-      <h2>Чем школа отличалась от других курсов</h2>
-      <p>Я сохранила имя Вани в названии: ему уже доверяли. Формат школы позволил показать всю линейку, команду и то, как устроено обучение.</p>
-      <figure class="case-diagram diagram-brand" aria-labelledby="brand-diagram">
-        <figcaption id="brand-diagram">4C: из чего сложилось предложение школы</figcaption>
-        <ul class="case-note-grid">
-          <li class="case-note"><strong>Школа</strong><span>Методология AURA, доверие к Ване и команда, которая сама собирала продукты с ИИ.</span></li>
-          <li class="case-note"><strong>Конкуренты</strong><span>Продуктовые школы учили анализировать, AI-курсы — пользоваться инструментами. В изученных предложениях не хватало связки между этими навыками и поддержкой.</span></li>
-          <li class="case-note"><strong>Контекст</strong><span>С ИИ стало проще создавать продукты. При этом люди тревожились, как меняется их работа и чему учиться дальше.</span></li>
-          <li class="case-note"><strong>Покупатели</strong><span>Всё чаще приходили с конкретной задачей. Даже те, кто освоил вайбкодинг, не всегда знали, какой продукт стоит делать.</span></li>
-        </ul>
-        <div class="case-diagram-arrow" aria-hidden="true"></div>
-        <div class="case-diagram-result"><strong>Предложение школы</strong><p>Понять клиента, собрать продукт своими руками и получить поддержку в процессе.</p></div>
+      <h2>Позиционирование бренда</h2>
+      <figure class="brand-model" aria-labelledby="brand-diagram">
+        <figcaption id="brand-diagram">4C</figcaption>
+        <div class="brand-field">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#3657d2" stroke-width="3">
+            <rect x="5" y="5" width="208" height="160" rx="45"/><rect x="187" y="5" width="208" height="160" rx="45"/>
+            <rect x="5" y="135" width="208" height="160" rx="45"/><rect x="187" y="135" width="208" height="160" rx="45"/>
+          </svg>
+          <span>Компания, бренд и продукт</span><span>Конкуренты</span>
+          <span>Культурный контекст</span><span>Покупатели</span>
+          <b class="brand-core">Brand<br>Proposition</b>
+        </div>
+        <p>Четыре ракурса для работы над позиционированием бренда.</p>
       </figure>
-      <p>В бренд-брифе эту роль школы называли «рассеивать туман»: помочь человеку понять свою ситуацию, увидеть варианты и выбрать, что проверить. Для визуального брифа я выделила экспертизу, поддержку и готовность пробовать новое. Тёплый оранжевый рассматривала как способ передать этот характер и выделиться среди изученных EdTech-брендов.</p>
       <h2>Один сайт для курсов, магазина и материалов</h2>
       <p>Я спроектировала единый сайт школы и собрала его с помощью ИИ. На сайте можно сравнить программы, почитать материалы школы до покупки и записаться на курс.</p>
       <figure class="case-site">
@@ -217,23 +107,19 @@
         <figcaption>На главной можно сравнить программы по задачам: создать продукт, освоить ИИ или автоматизировать работу.</figcaption>
       </figure>
       <h2>Как я связала визиты с заказами</h2>
-      <p>Я добавила UTM-метки ко всем маркетинговым ссылкам и настроила сбор данных на сайте. Метка сохраняла информацию о переходе, а ID визита помогал найти связанный заказ в CRM.</p>
-      <figure class="case-diagram diagram-analytics" aria-labelledby="analytics-diagram">
-        <figcaption id="analytics-diagram">Путь от ссылки в письме до заказа</figcaption>
-        <p class="case-diagram-input">Пример: человек перешёл из рассылки, а затем купил курс.</p>
-        <ol class="case-note-grid case-note-steps" role="list">
-          <li class="case-note"><strong>Письмо</strong><span>UTM-метка на ссылке указывает на рассылку.</span></li>
-          <li class="case-note"><strong>Сайт</strong><span>Сайт сохраняет метку, источник перехода и ID визита.</span></li>
-          <li class="case-note"><strong>Заказ в CRM</strong><span>По ID визита находим переход, связанный с заказом.</span></li>
-        </ol>
+      <p>Я разметила маркетинговые ссылки UTM-метками. Сайт сохранял метку, источник перехода и ID визита. По этому ID я связала визиты с заказами в CRM.</p>
+      <figure class="sources-map" aria-labelledby="analytics-diagram">
+        <figcaption id="analytics-diagram">Сквозная аналитика школы</figcaption>
+        <div class="tracks"><ul><li><strong>Сайт</strong><span>Визиты · UTM-метки · источник перехода</span></li><li><strong>CRM</strong><span>Заказы и все оплаты</span></li><li><strong>Яндекс Метрика</strong></li><li><strong>Сервис рассылок</strong></li><li><strong>Telegram-бот</strong></li></ul><div class="track-bend"><svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 112 320"><path d="M0 32 C50 32 55 144 94 144 H112" stroke="#397c79"/><path d="M0 96 C50 96 55 152 94 152 H112" stroke="#ac623d"/><path d="M0 160 C50 160 55 160 94 160 H112" stroke="#637b9b"/><path d="M0 224 C50 224 55 168 94 168 H112" stroke="#a07e3c"/><path d="M0 288 C50 288 55 176 94 176 H112" stroke="#936b86"/></svg></div><div class="track-end"><strong>Отчёт по визитам, заказам и оплатам</strong></div></div>
+        <p class="track-note">По ID визита я связала заказ из CRM с переходом на сайте. Так команда могла увидеть, по какой ссылке пришёл покупатель.</p>
       </figure>
-      <p>В дашборде я объединила данные о заказах с данными Яндекс Метрики, рассылок и Telegram-бота. В анкете отдельно спрашивала: «Где вы узнали о школе?» Так команда могла видеть, по какой ссылке человек пришёл, и отдельно узнавать, где он впервые услышал о школе.</p>
+      <p>В анкете я отдельно спрашивала: «Где вы узнали о школе?» По ссылке команда видела, откуда человек перешёл на сайт, а из ответа узнавала, где он впервые услышал о школе.</p>
       <p><a href="https://zamesinschool.ru/">Сайт школы ↗</a></p>
     </article>
   </main>
   <script type="module">
     import { localizePage } from '/static-language.js?v=pebble-toggle';
-    import copy from './english.js?v=case-proof';
+    import copy from './english.js?v=four-circles';
 
     localizePage(copy);
   </script>
