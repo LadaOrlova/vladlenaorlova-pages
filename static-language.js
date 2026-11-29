@@ -1,4 +1,4 @@
-import { addLanguageSwitch, language, languageUrl } from './language.js';
+import { addLanguageSwitch, language, languageUrl } from './language.js?v=pebble';
 
 const localizedPaths = new Set(['/', '/projects/', '/resume/', '/blog/ableton/', '/zhivoy-pesok/']);
 

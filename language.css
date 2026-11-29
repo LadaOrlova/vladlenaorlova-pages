@@ -1,69 +1,64 @@
 .language-switch {
+  --step: 2.25rem;
+  --pebble-offset: 0px;
   position: relative;
   display: inline-flex;
-  align-items: center;
-  color: inherit;
-  white-space: nowrap;
-  font: italic 500 1rem/1 Georgia, serif;
+  align-items: stretch;
   vertical-align: middle;
+  isolation: isolate;
+  color: inherit;
+  font: 600 .6875rem/1 system-ui, sans-serif;
 }
+
+.language-switch[data-language="en"] { --pebble-offset: var(--step); }
 
 .language-switch::before {
   position: absolute;
-  inset-inline-start: 50%;
-  inset-block-start: 50%;
-  transform: translate(-50%, -54%);
-  color: var(--language-ink, #87443e);
-  content: "/" / "";
+  inset-inline: .55rem;
+  inset-block-start: 1.41rem;
+  height: 1px;
+  background: currentColor;
+  opacity: .24;
+  content: "";
   pointer-events: none;
 }
 
 .language-switch a {
   position: relative;
-  display: inline-grid;
-  place-items: center;
+  display: grid;
+  place-items: start center;
+  padding-block-start: 3px;
+  inline-size: var(--step);
   min-block-size: 2.75rem;
-  inline-size: 2.15em;
   color: inherit;
   text-decoration: none;
 }
 
-.language-switch a:first-child { padding-inline-end: .2em; }
-.language-switch a:last-child { padding-inline-start: .22em; }
+.language-switch a:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 
-.language-switch a::after {
+.language-switch a[aria-current="true"] { color: var(--language-ink, #793c34); }
+
+.language-switch a:focus-visible {
+  outline: 2px solid var(--language-ink, #793c34);
+  outline-offset: 1px;
+}
+
+.language-pebble {
   position: absolute;
-  inset-inline: .19em .43em;
-  inset-block-start: calc(50% + .51em);
-  height: .33em;
-  border-block-start: 1.5px solid var(--language-ink, #87443e);
-  border-radius: 47% 63% 0 0;
-  transform: rotate(-6deg) scaleX(0);
-  transform-origin: left;
-  transition: transform 160ms ease-out;
-  content: "";
+  z-index: 1;
+  inset-block-start: .63rem;
+  inset-inline-start: calc((var(--step) - 1.8rem) / 2);
+  width: 1.8rem;
+  height: 1.8rem;
+  background: url('/zhivoy-pesok/river-stones.png') 100% center / 300% 100% no-repeat;
+  filter: drop-shadow(0 2px 1px #2e251b70);
+  transform: translateX(var(--pebble-offset));
   pointer-events: none;
 }
 
-.language-switch a:last-child::after { inset-inline: .21em .02em; }
-
-.language-switch a[aria-current="true"] { color: var(--language-ink, #87443e); }
-.language-switch a:hover { text-decoration: none; }
-.language-switch a:hover::after,
-.language-switch a[aria-current="true"]::after { transform: rotate(-6deg) scaleX(1); }
-
-.language-switch a:focus-visible {
-  outline: 2px solid var(--language-ink, #87443e);
-  outline-offset: 2px;
-}
-
-nav > .language-switch { margin-inline-start: .7rem; }
-
 @media (max-width: 400px) {
-  nav > .language-switch { margin-inline-start: 0; }
-  .language-switch { font-size: .875rem; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .language-switch a::after { transition: none; }
+  .language-switch { --step: 1.95rem; }
 }

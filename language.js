@@ -27,8 +27,14 @@ export function languageUrl(locale, href = location.href) {
 export function addLanguageSwitch(container) {
   const group = document.createElement('span');
   group.className = 'language-switch';
+  group.dataset.language = language;
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', language === 'en' ? 'Site language' : 'Язык сайта');
+
+  const pebble = document.createElement('span');
+  pebble.className = 'language-pebble';
+  pebble.setAttribute('aria-hidden', 'true');
+  group.append(pebble);
 
   for (const [locale, label, name] of [['ru', 'RU', 'Русский'], ['en', 'ENG', 'English']]) {
     const link = document.createElement('a');
@@ -36,8 +42,29 @@ export function addLanguageSwitch(container) {
     link.lang = locale;
     link.hreflang = locale;
     link.textContent = label;
-    link.addEventListener('click', () => {
-      link.href = languageUrl(locale);
+    link.addEventListener('click', event => {
+      const destination = languageUrl(locale);
+      link.href = destination;
+      if (locale === language || event.button !== 0 || event.metaKey || event.ctrlKey ||
+          event.shiftKey || event.altKey || matchMedia('(prefers-reduced-motion: reduce)').matches ||
+          typeof pebble.animate !== 'function') return;
+
+      event.preventDefault();
+      const step = group.getBoundingClientRect().width / 2;
+      const from = language === 'en' ? step : 0;
+      const to = locale === 'en' ? step : 0;
+      if (pebble.getAnimations().length) return;
+
+      const animation = pebble.animate([
+        { transform: `translateX(${from}px)` },
+        { transform: `translate(${step / 2}px, -7px) rotate(${to > from ? 17 : -17}deg)` },
+        { transform: `translateX(${to}px)` },
+      ], { duration: 240, easing: 'ease-in-out', fill: 'forwards' });
+
+      animation.finished.then(() => {
+        location.assign(destination);
+      }, () => {});
+      addEventListener('pageshow', () => animation.cancel(), { once: true });
     });
     link.setAttribute('aria-label', name);
     if (locale === language) link.setAttribute('aria-current', 'true');
