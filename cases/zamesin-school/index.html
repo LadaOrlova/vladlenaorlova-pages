@@ -24,50 +24,71 @@
     article h1 { font: 650 clamp(2rem, 6vw, 3.6rem)/1.12 system-ui, sans-serif; letter-spacing: -.045em; margin: 0 0 1.5rem; }
     article h2 { font: 650 clamp(1.3rem, 4vw, 1.65rem)/1.25 system-ui, sans-serif; margin: 2rem 0 .6rem; }
     article p { max-width: 65ch; }
-    .case-diagram { margin:2rem 0; padding:clamp(.9rem,3vw,2rem); background:#f8f5ec; color:#292b25; border-top:2px solid #514d40; }
-    .case-diagram figcaption {font:500 clamp(1.4rem,4vw,2.1rem)/1.12 Georgia,serif; margin-bottom:1.1rem}
-    .case-note-grid,.route {list-style:none;padding:0;margin:0}
-    .case-note-grid {display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-    .case-note {border-top:3px solid #41796c;padding:.65rem 0}
-    .case-note-lilac {border-color:#ac613e}
-    .case-note span {display:block;margin-top:.45rem;line-height:1.48}
-    .merge {display:block;width:100%;height:3rem;fill:none;stroke-width:3}
-    .case-diagram-result,.proposition {text-align:center;border-block:1px solid #aa9679;padding:.8rem}
-    .case-diagram-result p,.proposition p {margin:.3rem auto;font:500 1.25rem/1.35 Georgia,serif}
-    .sources-map {--blue:#284cc8;margin:2rem 0;padding:clamp(1rem,3vw,2rem);color:#182853;font-family:Arial,sans-serif;background-color:#e8edea;background-image:linear-gradient(#55758718 1px,transparent 1px),linear-gradient(90deg,#55758718 1px,transparent 1px);background-size:22px 22px}
-    .sources-map figcaption {color:#203ca3;font-size:clamp(1.55rem,4vw,2.65rem);line-height:1.05;letter-spacing:-.04em}
-    .tracks {display:grid;grid-template-columns:minmax(0,1.28fr) minmax(1.8rem,.42fr) minmax(0,1.15fr);align-items:center;margin:1rem 0}
+    .case-site {margin:1.5rem 0}
+    .case-site img {display:block;width:100%;height:auto}
+    .case-site figcaption {font-size:.9rem}
+
+    .case-panel {
+      --ink:#202f57;
+      --line:#415be0;
+      margin:1.6rem 0 2rem;
+      padding:clamp(1rem,3.5vw,2rem);
+      border-radius:.8rem;
+      background:#eef0f3;
+      color:var(--ink);
+      font-family:system-ui,sans-serif;
+    }
+    .case-panel figcaption {color:var(--ink);font-size:clamp(1.5rem,4vw,2.35rem);font-weight:550;line-height:1.12;letter-spacing:-.04em}
+    .case-panel .diagram-note {margin:1.25rem 0 0;max-width:62ch;font-size:.96rem;line-height:1.45}
+
+    .orb {
+      isolation:isolate;
+      display:grid;
+      place-content:center;
+      aspect-ratio:1;
+      border-radius:50%;
+      text-align:center;
+      color:#182644;
+      background:radial-gradient(ellipse at 36% 22%,#b7e3ee 2%,transparent 53%),
+        radial-gradient(ellipse at 36% 60%,#baabda 9%,#d7a1cb 38%,transparent 72%),
+        linear-gradient(140deg,#e9f2ff 12%,#ffe0ad 58%,#ffa75d 80%,#ff814c);
+      box-shadow:inset -3px -5px 11px #ffad65b0,inset 1px 2px 5px #fffc,
+        6px 8px 16px #ff994bba,12px 14px 31px #ff775b99,3px 4px 43px #c29de77a;
+    }
+    .orb::before {
+      content:"";position:absolute;inset:-8%;z-index:-1;border-radius:50%;
+      background:linear-gradient(155deg,#c8d4ec 5%,#d4c4db 49%,#e99da7 89%);
+      clip-path:inset(0 50% 0 0);
+      mask-image:radial-gradient(circle closest-side,transparent 68%,#000 70%);
+    }
+    .brand-field {position:relative;isolation:isolate;max-width:33rem;margin:1.35rem auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));aspect-ratio:1.55;align-items:center;text-align:center;font-size:clamp(.94rem,2vw,1.16rem);line-height:1.22}
+    .brand-field svg {position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke:var(--line)}
+    .brand-field rect {stroke-width:2;vector-effect:non-scaling-stroke}
+    .brand-field>span {max-width:10em;justify-self:center;padding:0 .35em;text-wrap:balance}
+    .brand-core {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:26%;font-weight:600;font-size:clamp(.75rem,1.7vw,1.04rem)}
+
+    .tracks {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(1.5rem,.5fr) minmax(0,1fr);align-items:center;margin:1.25rem 0 2rem}
     .tracks ul {align-self:stretch;margin:0;padding:0;list-style:none;display:grid;grid-template-rows:repeat(5,1fr)}
-    .tracks li {min-height:3.4rem;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:.35rem;box-sizing:border-box;line-height:1.2}
-    .tracks li::after {content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--blue)}
+    .tracks li {min-height:3.25rem;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:.35rem;box-sizing:border-box;line-height:1.2;border-bottom:2px solid var(--line)}
     .tracks li strong {font-weight:600}.tracks li span {font-size:.85rem}
     .track-bend {align-self:stretch;position:relative}
     .tracks svg {position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateY(calc(10% - 1px))}
-    .tracks path {fill:none;stroke:var(--blue);stroke-width:2;vector-effect:non-scaling-stroke}
-    .track-end {position:relative;isolation:isolate;margin-top:3.4rem;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;box-sizing:border-box;padding:12%;color:#1a2757;background:radial-gradient(ellipse at 34% 24%,#c1edf1,transparent 48%),radial-gradient(ellipse at 38% 72%,#cfa6d5,transparent 57%),radial-gradient(circle at 82% 70%,#ffae77,transparent 58%),#c8c4df;box-shadow:7px 8px 22px #ec86594d}
-    .track-end::before {content:"";position:absolute;z-index:-1;inset:-4% 50% -4% -4%;border-radius:999px 0 0 999px;background:linear-gradient(145deg,#fcfbff94,#c1c5e459 58%,#d79ca775);box-shadow:inset 1px 0 3px #fff9}
-    .track-end strong {font-size:clamp(.95rem,2vw,1.45rem);line-height:1.15}
-    .track-note {margin:1.3rem 0 0;max-width:56ch;line-height:1.45}
-    @media(max-width:34rem){.sources-map{width:calc(100% + 1rem);margin-left:-.5rem;box-sizing:border-box;padding:.8rem}.tracks{grid-template-columns:minmax(0,1.06fr) 1.3rem minmax(0,1fr)}.tracks li{min-height:3.9rem;font-size:.92rem}.tracks li span{font-size:.76rem}.track-end{margin-top:3.9rem;padding:8%}.track-end strong{font-size:.86rem}}
-    .case-site {margin:1.5rem 0}.case-site img {display:block;width:100%;height:auto}.case-site figcaption {font-size:.9rem}
-    @media(max-width:42rem){.evidence{grid-template-columns:1fr}.case-diagram{overflow-wrap:break-word}}
-    .brand-model {margin:1rem 0 2rem;padding:clamp(.8rem,3vw,2rem);color:#152c80;font-family:Arial,sans-serif;background-color:#e8edea;background-image:linear-gradient(#55758718 1px,transparent 1px),linear-gradient(90deg,#55758718 1px,transparent 1px);background-size:22px 22px}
-    .brand-model figcaption {font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.1;letter-spacing:-.04em}
-    .brand-field {position:relative;isolation:isolate;max-width:34rem;margin:.7rem auto;display:grid;grid-template-columns:repeat(2,1fr);aspect-ratio:1.45;align-items:center;text-align:center;font-size:clamp(.92rem,2.2vw,1.2rem);line-height:1.16}
-    .brand-field svg {position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-    .brand-field>span {max-width:11em;justify-self:center;padding:0 .3em}
-    .brand-core {position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:26%;aspect-ratio:1;border-radius:50%;display:grid;place-content:center;background:radial-gradient(at 20% 20%,#b9e3ef,transparent 65%),linear-gradient(135deg,#b6bddc,#d1a8d3 65%,#ffb170);box-shadow:4px 4px 15px #f8a67155;font-weight:600;font-size:clamp(.73rem,1.8vw,1.03rem);color:#202e55}
-    .brand-core::before {content:"";position:absolute;inset:-4% 50% -4% -4%;border-radius:999px 0 0 999px;background:linear-gradient(150deg,#fff6,#aeb4d533);z-index:-1}
-    .brand-model p {margin:.5rem 0 0;font-size:.95rem}
-    @media(max-width:36rem){.brand-field{aspect-ratio:1.06}.brand-field>span{max-width:8em}}
-    .campaign {margin:1.5rem 0 2rem;padding:clamp(1.2rem,4vw,2.4rem);background:#e7ece0;color:#263b30;border-radius:.9rem}
+    .tracks path {fill:none;stroke:var(--line);stroke-width:2;vector-effect:non-scaling-stroke}
+    .track-end {position:relative;margin-top:3.25rem;box-sizing:border-box;padding:11%;font-size:clamp(.9rem,2vw,1.32rem);line-height:1.2;text-wrap:balance}
+    @media(max-width:36rem){
+      .brand-field {aspect-ratio:1.08}
+      .tracks {grid-template-columns:minmax(0,1.05fr) 1.35rem minmax(0,1fr)}
+      .tracks li {min-height:3.75rem;font-size:.92rem}
+      .tracks li span {font-size:.8rem}
+      .track-end {margin-top:3.75rem;padding:8%;font-size:.85rem}
+    }
     .campaign figcaption {display:grid;gap:.25rem}
-    .campaign-total {font:500 clamp(3.15rem,10vw,5.8rem)/1 Georgia,serif;letter-spacing:-.055em}
-    .campaign-caption {font-size:1rem;line-height:1.35}
-    .campaign-channels {display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem 1.1rem;border-top:1px solid #b0bdab;margin-top:1.35rem;padding-top:1.15rem}
-    .channel {font:500 clamp(1.04rem,2.35vw,1.38rem)/1.4 Georgia,serif;max-width:100%}
-    .channel a {text-decoration:underline;text-decoration-color:#adbba6;text-decoration-thickness:1px}
-    .channel a:hover,.channel a:focus-visible {text-decoration-color:currentColor;color:#193325}
+    .campaign-total {font:500 clamp(3.15rem,10vw,5.8rem)/1 system-ui,sans-serif;letter-spacing:-.055em}
+    .campaign-caption {font-size:1rem;font-weight:450;line-height:1.35;letter-spacing:normal}
+    .campaign-channels {display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem 1.1rem;border-top:1px solid #b9c4d8;margin-top:1.35rem;padding-top:1.15rem}
+    .channel {font:500 clamp(1.04rem,2.35vw,1.3rem)/1.45 system-ui,sans-serif;max-width:100%}
+    .channel a {text-decoration:underline;text-decoration-color:#a4afc9;text-decoration-thickness:1px}
+    .channel a:hover,.channel a:focus-visible {text-decoration-color:currentColor;color:#2e47bb}
     .channel sup {font:600 .62em/1 system-ui,sans-serif;margin-left:.2em}
     .channel sup a {padding:.22em}
   </style>
@@ -90,18 +111,18 @@
       <h2>Что я исследовала</h2>
       <p>Я инициировала исследование по методологии Advanced Jobs To Be Done (AJTBD), чтобы понять, какую задачу люди хотели решить с помощью обучения. Я сопоставила анкеты и отзывы выпускников, ответы до покупки и интервью команды. Смотрела, что человек уже пробовал, что ему мешало и как он понял бы, что обучение помогло.</p>
       <p>Я изучила продуктовые школы и курсы по вайбкодингу. Одной из заметных альтернатив платному курсу оказалось самостоятельное обучение с помощью YouTube, Telegram и ChatGPT.</p>
-      <figure class="brand-model" aria-labelledby="brand-diagram">
+      <figure class="case-panel brand-model" aria-labelledby="brand-diagram">
         <figcaption id="brand-diagram">4C</figcaption>
         <div class="brand-field">
-          <svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#3657d2" stroke-width="3">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
             <rect x="5" y="5" width="208" height="160" rx="45"/><rect x="187" y="5" width="208" height="160" rx="45"/>
             <rect x="5" y="135" width="208" height="160" rx="45"/><rect x="187" y="135" width="208" height="160" rx="45"/>
           </svg>
           <span>Компания, бренд и продукт</span><span>Конкуренты</span>
           <span>Культурный контекст</span><span>Покупатели</span>
-          <b class="brand-core">Brand<br>Proposition</b>
+          <b class="orb brand-core">Brand<br>Proposition</b>
         </div>
-        <p>4C помогает сформулировать предложение бренда. Для этого сопоставляют сильные стороны компании и продукта, предложения конкурентов, культурный контекст и потребности покупателей.</p>
+        <p class="diagram-note">4C помогает сформулировать предложение бренда. Для этого сопоставляют сильные стороны компании и продукта, предложения конкурентов, культурный контекст и потребности покупателей.</p>
       </figure>
       <h2>От разрозненных площадок к единому сайту школы</h2>
       <p>Я спроектировала единый сайт школы и собрала его с помощью ИИ. На сайте можно сравнить программы, почитать материалы школы до покупки и записаться на курс.</p>
@@ -111,15 +132,15 @@
       </figure>
       <h2>Как я связала визиты с заказами</h2>
       <p>Я разметила маркетинговые ссылки UTM-метками. Сайт сохранял метку, источник перехода и ID визита. По этому ID я связала визиты с заказами в CRM.</p>
-      <figure class="sources-map" aria-labelledby="analytics-diagram">
+      <figure class="case-panel sources-map" aria-labelledby="analytics-diagram">
         <figcaption id="analytics-diagram">Сквозная аналитика школы</figcaption>
-        <div class="tracks"><ul><li><strong>Сайт</strong><span>Визиты · UTM-метки · источник перехода</span></li><li><strong>CRM</strong><span>Заказы и все оплаты</span></li><li><strong>Яндекс Метрика</strong></li><li><strong>Сервис рассылок</strong></li><li><strong>Telegram-бот</strong></li></ul><div class="track-bend"><svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 112 320"><path d="M0 32 C50 32 55 144 94 144 H112" stroke="#397c79"/><path d="M0 96 C50 96 55 152 94 152 H112" stroke="#ac623d"/><path d="M0 160 C50 160 55 160 94 160 H112" stroke="#637b9b"/><path d="M0 224 C50 224 55 168 94 168 H112" stroke="#a07e3c"/><path d="M0 288 C50 288 55 176 94 176 H112" stroke="#936b86"/></svg></div><div class="track-end"><strong>Отчёт по визитам, заказам и оплатам</strong></div></div>
-        <p class="track-note">По ID визита я связала заказ из CRM с переходом на сайте. Так команда могла увидеть, по какой ссылке пришёл покупатель.</p>
+        <div class="tracks"><ul><li><strong>Сайт</strong><span>Визиты · UTM-метки · источник перехода</span></li><li><strong>CRM</strong><span>Заказы и все оплаты</span></li><li><strong>Яндекс Метрика</strong></li><li><strong>Сервис рассылок</strong></li><li><strong>Telegram-бот</strong></li></ul><div class="track-bend"><svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 112 320"><path d="M0 32 C50 32 55 144 94 144 H112"/><path d="M0 96 C50 96 55 152 94 152 H112"/><path d="M0 160 C50 160 55 160 94 160 H112"/><path d="M0 224 C50 224 55 168 94 168 H112"/><path d="M0 288 C50 288 55 176 94 176 H112"/></svg></div><div class="orb track-end"><strong>Отчёт по визитам, заказам и оплатам</strong></div></div>
+        <p class="diagram-note">По ID визита я связала заказ из CRM с переходом на сайте. Так команда могла увидеть, по какой ссылке пришёл покупатель.</p>
       </figure>
       <p>В анкете я отдельно спрашивала: «Где вы узнали о школе?» По ссылке команда видела, откуда человек перешёл на сайт, а из ответа узнавала, где он впервые услышал о школе.</p>
       <h2 id="mindbox">Как мы представили школу в кампании с Mindbox</h2>
       <p>Вместе с Mindbox мы спроектировали лабораторию вайбкодинга с Ваней Замесиным для второго дня конференции. В анонсах лаборатории профильные Telegram-каналы назвали Школу Вани Замесина.</p>
-      <figure class="campaign" aria-labelledby="telegram-coverage">
+      <figure class="case-panel campaign" aria-labelledby="telegram-coverage">
         <figcaption id="telegram-coverage"><strong class="campaign-total">≈164 000</strong><span class="campaign-caption">просмотров у анонсов, где упоминалась школа</span></figcaption>
         <div class="campaign-channels">
           <span class="channel"><a href="https://t.me/setters/14519">SETTERS Media</a></span>
