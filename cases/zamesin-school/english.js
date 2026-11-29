@@ -4,16 +4,10 @@ export default {
   "← К кейсам": "← Back to case studies",
   "Как я запустила бренд «Школа Вани Замесина»": "How I launched the Vanya Zamesin School brand",
   "У Вани уже были авторские курсы, аудитория и продажи. Я предложила собрать курсы под одним брендом, чтобы на сайте школы человек мог сравнить программы по своим задачам и выбрать, с чего начать.": "Vanya already had his own courses, an audience, and sales. I proposed bringing the courses under one school brand so people could compare them based on what they needed and decide where to start.",
-  "Зачем покупали «Как делать продукт» и Boost": "Why people bought How to Build a Product and Boost",
   "По Advanced Jobs To Be Done (AJTBD) я сопоставила анкеты и отзывы выпускников, ответы до покупки и интервью команды. Смотрела, какую задачу человек хотел решить, что уже попробовал, что ему мешало и по чему он судил бы об успехе.": "I used Advanced Jobs to Be Done (AJTBD) to compare alumni surveys and feedback, answers given before purchase, and interviews conducted by the team. I looked at the problem people wanted to solve, what they had tried, what got in their way, and how they would judge success.",
   "Сравнила продуктовые школы и курсы по вайбкодингу. Заметной альтернативой платному курсу было самообучение через YouTube, Telegram и ChatGPT.": "I compared product schools and vibe coding courses. A common alternative to paying for a course was to teach yourself through YouTube, Telegram, and ChatGPT.",
-  "Две задачи, два курса": "Two jobs, two courses",
   "Как делать продукт": "How to Build a Product",
-  "Понять, что нужно рынку и что делать с продуктом дальше.": "Understand what the market needs and what to do with the product next.",
   "Boost": "Boost",
-  "Взять свою задачу и собрать работающий прототип с ИИ.": "Take a problem of your own and build a working prototype with AI.",
-  "Что связало курсы": "What connects the courses",
-  "Понять, что стоит делать, и научиться делать это самостоятельно.": "Figure out what’s worth building and learn to build it yourself.",
   "Конкуренты": "Competition",
   "Покупатели": "Consumers",
   "Один сайт для курсов, магазина и материалов": "One site for the courses, shop, and resources",
@@ -37,5 +31,7 @@ export default {
   "Визиты · UTM-метки · источник перехода": "Visits · UTM tags · referrer",
   "По ID визита я связала заказ из CRM с переходом на сайте. Так команда могла увидеть, по какой ссылке пришёл покупатель.": "I used the visit ID to match each linked CRM order to a website visit, so the team could see which link brought the buyer to the site.",
   "Позиционирование бренда": "Brand positioning",
-  "Четыре ракурса для работы над позиционированием бренда.": "Four perspectives on brand positioning."
+  "Четыре ракурса для работы над позиционированием бренда.": "Four perspectives on brand positioning.",
+  "Что я исследовала": "What I researched",
+  "Когда я пришла, курс «Как делать продукт» шёл уже восемь лет. Boost был новым курсом.": "When I joined, How to Build a Product had been running for eight years. Boost was a new course."
 };
