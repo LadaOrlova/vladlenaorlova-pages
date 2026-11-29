@@ -1,46 +1,69 @@
 .language-switch {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 2px;
-  padding: 2px;
-  border: 1px solid color-mix(in srgb, currentColor 23%, transparent);
-  border-radius: 999px;
-  background: var(--language-surface, #ffffff50);
+  color: inherit;
   white-space: nowrap;
-  font: 650 .7rem/1 system-ui, sans-serif;
-  letter-spacing: .045em;
+  font: italic 500 1rem/1 Georgia, serif;
   vertical-align: middle;
 }
 
+.language-switch::before {
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-start: 50%;
+  transform: translate(-50%, -54%);
+  color: var(--language-ink, #87443e);
+  content: "/" / "";
+  pointer-events: none;
+}
+
 .language-switch a {
+  position: relative;
   display: inline-grid;
   place-items: center;
-  min-inline-size: 2rem;
-  min-block-size: 1.65rem;
-  padding-inline: .34rem;
-  border-radius: inherit;
+  min-block-size: 2.75rem;
+  inline-size: 2.15em;
   color: inherit;
   text-decoration: none;
 }
 
-.language-switch a:hover {
-  background: color-mix(in srgb, currentColor 10%, transparent);
-  text-decoration: none;
+.language-switch a:first-child { padding-inline-end: .2em; }
+.language-switch a:last-child { padding-inline-start: .22em; }
+
+.language-switch a::after {
+  position: absolute;
+  inset-inline: .19em .43em;
+  inset-block-start: calc(50% + .51em);
+  height: .33em;
+  border-block-start: 1.5px solid var(--language-ink, #87443e);
+  border-radius: 47% 63% 0 0;
+  transform: rotate(-6deg) scaleX(0);
+  transform-origin: left;
+  transition: transform 160ms ease-out;
+  content: "";
+  pointer-events: none;
 }
 
-.language-switch a[aria-current="true"] {
-  background: var(--language-active, #393247);
-  color: var(--language-active-text, #fffaf4);
-}
+.language-switch a:last-child::after { inset-inline: .21em .02em; }
+
+.language-switch a[aria-current="true"] { color: var(--language-ink, #87443e); }
+.language-switch a:hover { text-decoration: none; }
+.language-switch a:hover::after,
+.language-switch a[aria-current="true"]::after { transform: rotate(-6deg) scaleX(1); }
 
 .language-switch a:focus-visible {
-  outline: 2px solid var(--language-active, #393247);
+  outline: 2px solid var(--language-ink, #87443e);
   outline-offset: 2px;
 }
 
-nav > .language-switch { margin-inline-start: .8rem; }
+nav > .language-switch { margin-inline-start: .7rem; }
 
 @media (max-width: 400px) {
-  .language-switch a { min-inline-size: 1.75rem; }
   nav > .language-switch { margin-inline-start: 0; }
+  .language-switch { font-size: .875rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-switch a::after { transition: none; }
 }
