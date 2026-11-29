@@ -3,7 +3,6 @@ export default {
   "Основная навигация": "Main navigation",
   "← К кейсам": "← Back to case studies",
   "Как я запустила бренд «Школа Вани Замесина»": "How I launched the Vanya Zamesin School brand",
-  "У Вани уже были авторские курсы, аудитория и продажи. Я предложила собрать курсы под одним брендом, чтобы на сайте школы человек мог сравнить программы по своим задачам и выбрать, с чего начать.": "Vanya already had his own courses, an audience, and sales. I proposed bringing the courses under one school brand so people could compare them based on what they needed and decide where to start.",
   "Я инициировала исследование по методологии Advanced Jobs To Be Done (AJTBD). Цель исследования — понять, с какой задачей люди приходили на курсы, как уже пытались её решить, что им мешало и по каким признакам они оценивали результат. Материалом для исследования стали анкеты и отзывы выпускников, ответы до покупки и интервью команды.": "I initiated a study using Advanced Jobs to Be Done (AJTBD). The aim was to understand what people came to the courses to do, what they had already tried, what stood in their way, and how they would judge success. The study drew on alumni surveys and feedback, responses from prospective students, and interviews conducted by the team.",
   "Сравнила продуктовые школы и курсы по вайбкодингу. Заметной альтернативой платному курсу было самообучение через YouTube, Telegram и ChatGPT.": "I compared product schools and vibe coding courses. A common alternative to paying for a course was to teach yourself through YouTube, Telegram, and ChatGPT.",
   "Как делать продукт": "How to Build a Product",
@@ -33,5 +32,10 @@ export default {
   "Позиционирование бренда": "Brand positioning",
   "Четыре ракурса для работы над позиционированием бренда.": "Four perspectives on brand positioning.",
   "Что я исследовала": "What I researched",
-  "Когда я пришла, курс «Как делать продукт» шёл уже восемь лет. Boost был новым курсом.": "When I joined, How to Build a Product had been running for eight years. Boost was a new course."
+  "Когда я пришла, курс «Как делать продукт» шёл уже восемь лет. Boost был новым курсом.": "When I joined, How to Build a Product had been running for eight years. Boost was a new course.",
+  "Ваня Замесин — предприниматель, продакт-менеджер, автор методологий Advanced Jobs To Be Done (AJTBD) и Next Move Theory (NMT).": "Vanya Zamesin is an entrepreneur, product manager and the creator of Advanced Jobs To Be Done (AJTBD) and Next Move Theory (NMT).",
+  "У Вани сильный личный бренд. Он автор курса": "Vanya has a strong personal brand. He created",
+  "«Как Делать Продукт»": "How to Build a Product",
+  ", который прошли более 13 000 специалистов и предпринимателей, и интенсива по работе с ИИ и вайбкодингу": ", a course completed by more than 13,000 professionals and entrepreneurs, and an intensive course on AI and vibe coding called",
+  "Я предложила собрать курсы, методологию и весь объём экспертного контента под одним брендом.": "I proposed bringing his courses, methodology and all his teaching materials together under one brand."
 };
